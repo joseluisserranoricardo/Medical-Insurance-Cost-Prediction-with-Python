@@ -1,4 +1,4 @@
-![distribution of charges](https://github.com/user-attachments/assets/fd6cfce3-a7ca-47c7-abc7-84abb141d2fe)# 🏥 Medical Insurance Cost Prediction  
+# 🏥 Medical Insurance Cost Prediction  
 ### Regression Modeling & Risk Factor Analysis  
 
 Author: **Jose Serrano**  
